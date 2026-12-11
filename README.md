@@ -173,7 +173,7 @@ Hooks ✓ (the plugin's own event handlers) · MCP ✓ (ctx tools built into the
 <details id="install-opencode"><summary><b>OpenCode</b></summary>
 
 ```sh
-opencode plugin add context-mode
+opencode plugin context-mode
 ```
 
 ```sh
